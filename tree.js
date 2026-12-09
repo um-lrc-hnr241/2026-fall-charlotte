@@ -59,14 +59,16 @@ const FRUITS = [
  {
   "n": 7,
   "name": "Build 7",
-  "kind": "Individual",
-  "status": "bud",
-  "note": "Not yet grown."
+  "kind": "Individual illustrations",
+  "status": "ripening",
+  "note": "An illustration of each member’s argument. On the site so far: Noa, Ollie, Will, Daisy.",
+  "link": "team.html",
+  "linkText": "Find them on the Paths →"
  },
  {
   "n": 0,
   "name": "The Crown",
-  "kind": "The final build",
+  "kind": "Build 8 · The final build",
   "status": "bud",
   "note": "The top of the tree. Not yet reached."
  }

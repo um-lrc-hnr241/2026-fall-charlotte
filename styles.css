@@ -897,3 +897,10 @@ body.orchard .portrait figcaption { margin-top: 1rem; font-family: var(--sans); 
 body.orchard .mv { margin: 0; }
 body.orchard .mv video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0a0e0c; border-radius: 0.3rem; border: 1px solid rgba(203, 216, 204, 0.25); box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.5); }
 body.orchard .mv figcaption { margin-top: 1rem; font-family: var(--sans); font-size: 0.85rem; line-height: 1.5; color: #b9c4ae; }
+
+/* Build 7: each member's illustration on their Path */
+.fruit-card.illus figure { margin: 0; }
+.fruit-card.illus .illus-img { display: block; border-radius: 0.3rem; overflow: hidden; box-shadow: 0 1.25rem 2.5rem rgba(20, 43, 34, 0.25); }
+.fruit-card.illus img { display: block; width: 100%; height: auto; transition: transform 0.8s var(--ease); }
+.fruit-card.illus .illus-img:hover img { transform: scale(1.025); }
+.fruit-card.illus figcaption { margin-top: 1.25rem; font-size: 1.08rem; line-height: 1.65; color: #263329; }
