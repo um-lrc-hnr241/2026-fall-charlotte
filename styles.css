@@ -892,3 +892,8 @@ body.orchard .portrait figcaption { margin-top: 1rem; font-family: var(--sans); 
 .trellis .lf path { fill: #24402f; }
 .trellis .deco > g:nth-child(3n) .lf path { fill: #1c3a2e; }
 .trellis .deco > g:nth-child(4n+1) .lf path { fill: #35503c; }
+
+/* the music video in the Orchard */
+body.orchard .mv { margin: 0; }
+body.orchard .mv video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0a0e0c; border-radius: 0.3rem; border: 1px solid rgba(203, 216, 204, 0.25); box-shadow: 0 2rem 5rem rgba(0, 0, 0, 0.5); }
+body.orchard .mv figcaption { margin-top: 1rem; font-family: var(--sans); font-size: 0.85rem; line-height: 1.5; color: #b9c4ae; }
