@@ -59,11 +59,11 @@ const FRUITS = [
  {
   "n": 7,
   "name": "Build 7",
-  "kind": "Individual illustrations",
+  "kind": "Individual",
   "status": "ripening",
-  "note": "An illustration of each member’s argument. On the site so far: Noa, Ollie, Will, Daisy.",
-  "link": "team.html",
-  "linkText": "Find them on the Paths →"
+  "note": "Written individually. On the site so far: Noa, Daisy.",
+  "link": "library.html#fruit-7",
+  "linkText": "Find it on the shelf →"
  },
  {
   "n": 0,

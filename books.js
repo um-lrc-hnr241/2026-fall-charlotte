@@ -465,6 +465,42 @@ const BOOKS = [
   "credit": "The opening lines of the team essay."
  },
  {
+  "id": "noa-7",
+  "who": "noa",
+  "author": "Noa Blackman",
+  "short": "Blackman",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Charlotte · Spokesperson",
+  "path": "Path 02",
+  "meta": [
+   "Charlotte",
+   "Spokesperson",
+   "3903 words"
+  ],
+  "opening": "To test whether a mind genuinely thinks, we can ask whether it produces something beyond the content of its original inputs. A system that only recombines these inputs may generate novelty without beginning anything new. John Milton's Paradise Lost depends on that distinction.",
+  "href": "noa.html#fruit-7",
+  "credit": "The opening lines of Noa’s Build 7."
+ },
+ {
+  "id": "daisy-7",
+  "who": "daisy",
+  "author": "Daisy Maturo",
+  "short": "Maturo",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Arnold · Designer",
+  "path": "Path 06",
+  "meta": [
+   "Arnold",
+   "Designer",
+   "3871 words"
+  ],
+  "opening": "In Book IV of John Milton’s Paradise Lost, Satan grapples with the consequences of his rebellion through his soliloquy. In it, Satan’s conscious thought pattern is riddled with rumination, cyclical thought patterns, rationalizations, and regret. He perceives a complete absence of conscious control.",
+  "href": "daisy.html#fruit-7",
+  "credit": "The opening lines of Daisy’s Build 7."
+ },
+ {
   "id": "bibliography",
   "lib": true,
   "who": "team",
