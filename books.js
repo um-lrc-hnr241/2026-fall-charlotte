@@ -501,6 +501,42 @@ const BOOKS = [
   "credit": "The opening lines of Noa’s Build 7."
  },
  {
+  "id": "oliver-7",
+  "who": "oliver",
+  "author": "Ollie Kaiden",
+  "short": "Kaiden",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Bernard · Moderator",
+  "path": "Path 03",
+  "meta": [
+   "Bernard",
+   "Moderator",
+   "3978 words"
+  ],
+  "opening": "To me, consciousness seemed simple: the ability to discern one’s own thoughts and opinions and to act on those decisions. Freedom followed from it, as acting on those decisions without repercussions or influence from outside sources.",
+  "href": "oliver.html#fruit-7",
+  "credit": "The opening lines of Ollie’s Build 7."
+ },
+ {
+  "id": "rhea-7",
+  "who": "rhea",
+  "author": "Rhea Ajmera",
+  "short": "Ajmera",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Elsie · Checker",
+  "path": "Path 04",
+  "meta": [
+   "Elsie",
+   "Checker",
+   "4362 words"
+  ],
+  "opening": "Before beginning this course, I understood consciousness in a fairly straightforward way. I thought of it as my awareness of my surroundings, thoughts, emotions, and existence.",
+  "href": "rhea.html#fruit-7",
+  "credit": "The opening lines of Rhea’s Build 7."
+ },
+ {
   "id": "will-7",
   "who": "will",
   "author": "Will Silbergeld",
