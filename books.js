@@ -465,6 +465,24 @@ const BOOKS = [
   "credit": "The opening lines of the team essay."
  },
  {
+  "id": "sasha-7",
+  "who": "sasha",
+  "author": "Sasha Sindwani",
+  "short": "Sindwani",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Ford · Recorder",
+  "path": "Path 01",
+  "meta": [
+   "Ford",
+   "Recorder",
+   "3798 words"
+  ],
+  "opening": "Consciousness seems to shape nearly every part of the human experience, yet its role in our thoughts and actions remains uncertain. Does our awareness of ourselves, our thoughts, and our experiences have a causal effect on what we do, or is consciousness simply along for the ride?",
+  "href": "sasha.html#fruit-7",
+  "credit": "The opening lines of Sasha’s Build 7."
+ },
+ {
   "id": "noa-7",
   "who": "noa",
   "author": "Noa Blackman",
@@ -481,6 +499,24 @@ const BOOKS = [
   "opening": "To test whether a mind genuinely thinks, we can ask whether it produces something beyond the content of its original inputs. A system that only recombines these inputs may generate novelty without beginning anything new. John Milton's Paradise Lost depends on that distinction.",
   "href": "noa.html#fruit-7",
   "credit": "The opening lines of Noa’s Build 7."
+ },
+ {
+  "id": "will-7",
+  "who": "will",
+  "author": "Will Silbergeld",
+  "short": "Silbergeld",
+  "fruit": 7,
+  "word": "Seven",
+  "line": "Man-in-Black · Devil’s advocate",
+  "path": "Path 05",
+  "meta": [
+   "Man-in-Black",
+   "Devil’s advocate",
+   "4115 words"
+  ],
+  "opening": "On its face, the traditional understanding of God’s intention in theological circles seems to settle the question; Satan is free, and simply chooses poorly. However, this is complicated considerably by the very consciousness Satan possesses.",
+  "href": "will.html#fruit-7",
+  "credit": "The opening lines of Will’s Build 7."
  },
  {
   "id": "daisy-7",
