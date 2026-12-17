@@ -67,10 +67,12 @@ const FRUITS = [
  },
  {
   "n": 0,
-  "name": "The Crown",
-  "kind": "Build 8 · The final build",
-  "status": "bud",
-  "note": "The top of the tree. Not yet reached."
+  "name": "Build 8",
+  "kind": "The final build · Individual",
+  "status": "ripening",
+  "note": "Written individually. On the site so far: Noa, Ollie, Daisy. Each of us illustrated our argument too.",
+  "link": "library.html#fruit-8",
+  "linkText": "Find it on the shelf →"
  }
 ];
 const LABELS = { ripe: "Ripe", ripening: "Ripening", bud: "Not yet grown" };
@@ -80,7 +82,7 @@ const LABELS = { ripe: "Ripe", ripening: "Ripening", bud: "Not yet grown" };
   function show(n) {
     const f = FRUITS.find(x => x.n === n);
     if (!f) return;
-    set("fi-no", f.n ? "Fruit 0" + f.n : "The top of the tree");
+    set("fi-no", f.n ? "Fruit 0" + f.n : "The crown · Fruit 08");
     set("fi-name", f.name);
     set("fi-kind", f.kind);
     set("fi-quote", f.quote);

@@ -573,6 +573,60 @@ const BOOKS = [
   "credit": "The opening lines of Daisy’s Build 7."
  },
  {
+  "id": "noa-8",
+  "who": "noa",
+  "author": "Noa Blackman",
+  "short": "Blackman",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Charlotte · Spokesperson",
+  "path": "Path 02",
+  "meta": [
+   "Charlotte",
+   "Spokesperson",
+   "592 words"
+  ],
+  "opening": "The cognitive principles we studied this semester seem to leave little room for a free, unified self.",
+  "href": "noa.html#fruit-8",
+  "credit": "The opening lines of Noa’s Build 8."
+ },
+ {
+  "id": "oliver-8",
+  "who": "oliver",
+  "author": "Ollie Kaiden",
+  "short": "Kaiden",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Bernard · Moderator",
+  "path": "Path 03",
+  "meta": [
+   "Bernard",
+   "Moderator",
+   "4633 words"
+  ],
+  "opening": "To me, consciousness seemed simple: the ability to discern one’s own thoughts and opinions and to act on those decisions. Freedom followed from it, as acting on those decisions without repercussions or influence from outside sources.",
+  "href": "oliver.html#fruit-8",
+  "credit": "The opening lines of Ollie’s Build 8."
+ },
+ {
+  "id": "daisy-8",
+  "who": "daisy",
+  "author": "Daisy Maturo",
+  "short": "Maturo",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Arnold · Designer",
+  "path": "Path 06",
+  "meta": [
+   "Arnold",
+   "Designer",
+   "374 words"
+  ],
+  "opening": "Throughout the semester, the six cognitive principles have painted a portrait of consciousness that stands against traditional ideas about what consciousness means: while it is typically viewed as a completely integrated, objective, and somewhat passive system, the six cognitive principles show that it functions somewhat independently of the rest of the brain, it is flawed and dynamic, and it plays an active role in eliciting perception and altering memory.",
+  "href": "daisy.html#fruit-8",
+  "credit": "The opening lines of Daisy’s Build 8."
+ },
+ {
   "id": "bibliography",
   "lib": true,
   "who": "team",
