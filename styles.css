@@ -921,3 +921,6 @@ body.orchard .mv figcaption { margin-top: 1rem; font-family: var(--sans); font-s
 .fruit-card.essay h3.sec:first-of-type { margin-top: 1.6rem; }
 .fruit-card.essay hr.sec-break { border: 0; height: 1px; margin: 2rem auto; width: 40%; background: linear-gradient(to right, transparent, var(--moss), transparent); }
 .fruit-card.illus .illus-fig { margin: 0 0 1.5rem; }
+
+/* Build 8: a line between the illustration and the writing below it */
+#fruit-8 .illus-fig:not(:last-child) { padding-bottom: 2rem; margin-bottom: 2.25rem; border-bottom: 1px solid rgba(82, 100, 71, 0.45); }
