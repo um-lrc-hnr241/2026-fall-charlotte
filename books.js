@@ -573,6 +573,24 @@ const BOOKS = [
   "credit": "The opening lines of Daisy’s Build 7."
  },
  {
+  "id": "sasha-8",
+  "who": "sasha",
+  "author": "Sasha Sindwani",
+  "short": "Sindwani",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Ford · Recorder",
+  "path": "Path 01",
+  "meta": [
+   "Ford",
+   "Recorder",
+   "643 words"
+  ],
+  "opening": "Contemporary cognitive science unsettles three familiar beliefs: that consciousness directs our minds, that we freely choose our actions, and that each of us is a single, continuous self.",
+  "href": "sasha.html#fruit-8",
+  "credit": "The opening lines of Sasha’s Build 8."
+ },
+ {
   "id": "noa-8",
   "who": "noa",
   "author": "Noa Blackman",
@@ -625,6 +643,24 @@ const BOOKS = [
   "opening": "The six cognitive principles we have learned about throughout this course challenge the traditional view of consciousness as a self-aware entity that understands its own thoughts and has control over its actions.",
   "href": "rhea.html#fruit-8",
   "credit": "The opening lines of Rhea’s Build 8."
+ },
+ {
+  "id": "will-8",
+  "who": "will",
+  "author": "Will Silbergeld",
+  "short": "Silbergeld",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Man-in-Black · Devil’s advocate",
+  "path": "Path 05",
+  "meta": [
+   "Man-in-Black",
+   "Devil’s advocate",
+   "385 words"
+  ],
+  "opening": "The semester began with a seemingly simple question: where does our consciousness come from? Far more questions than answers followed, but one thing became clear: no single source accounts for what we perceive as consciousness. Incorporating the six cognitive principles only builds upon this puzzle.",
+  "href": "will.html#fruit-8",
+  "credit": "The opening lines of Will’s Build 8."
  },
  {
   "id": "daisy-8",

@@ -924,3 +924,8 @@ body.orchard .mv figcaption { margin-top: 1rem; font-family: var(--sans); font-s
 
 /* Build 8: a line between the illustration and the writing below it */
 #fruit-8 .illus-fig:not(:last-child) { padding-bottom: 2rem; margin-bottom: 2.25rem; border-bottom: 1px solid rgba(82, 100, 71, 0.45); }
+
+/* the Crown, once every member's final build is in: a golden apple */
+.v2 .fruit.crown.ripe .skin { fill: #d6b45a; stroke: #9c7f2e; stroke-dasharray: none; }
+.v2 .fruit.crown.ripe .shine { display: block; }
+.v2 .fruit.crown.ripe text { fill: #fffaf0; }

@@ -69,8 +69,8 @@ const FRUITS = [
   "n": 0,
   "name": "Build 8",
   "kind": "The final build · Individual",
-  "status": "ripening",
-  "note": "Written individually. On the site so far: Noa, Ollie, Rhea, Daisy. Each of us illustrated our argument too.",
+  "status": "ripe",
+  "note": "Written individually by each of the six of us. Each of us illustrated our argument too.",
   "link": "library.html#fruit-8",
   "linkText": "Find it on the shelf →"
  }
