@@ -70,7 +70,7 @@ const FRUITS = [
   "name": "Build 8",
   "kind": "The final build · Individual",
   "status": "ripening",
-  "note": "Written individually. On the site so far: Noa, Ollie, Daisy. Each of us illustrated our argument too.",
+  "note": "Written individually. On the site so far: Noa, Ollie, Rhea, Daisy. Each of us illustrated our argument too.",
   "link": "library.html#fruit-8",
   "linkText": "Find it on the shelf →"
  }

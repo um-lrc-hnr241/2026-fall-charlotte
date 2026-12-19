@@ -609,6 +609,24 @@ const BOOKS = [
   "credit": "The opening lines of Ollie’s Build 8."
  },
  {
+  "id": "rhea-8",
+  "who": "rhea",
+  "author": "Rhea Ajmera",
+  "short": "Ajmera",
+  "fruit": 8,
+  "word": "Eight",
+  "line": "Elsie · Checker",
+  "path": "Path 04",
+  "meta": [
+   "Elsie",
+   "Checker",
+   "620 words"
+  ],
+  "opening": "The six cognitive principles we have learned about throughout this course challenge the traditional view of consciousness as a self-aware entity that understands its own thoughts and has control over its actions.",
+  "href": "rhea.html#fruit-8",
+  "credit": "The opening lines of Rhea’s Build 8."
+ },
+ {
   "id": "daisy-8",
   "who": "daisy",
   "author": "Daisy Maturo",
